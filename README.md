@@ -168,6 +168,7 @@ go install go.chardoncs.dev/downjack@latest
 - Node
 - OCaml
 - Objective-C
+- Odin
 - Opa
 - OpenCart
 - OracleForms
@@ -246,6 +247,7 @@ go install go.chardoncs.dev/downjack@latest
 - `LGPL-2.0`
 - `LGPL-3.0`
 - `MIT`
+- `MITNC-1.0`
 - `MPL-2.0`
 - `OSL-3.0`
 - `PostgreSQL`
