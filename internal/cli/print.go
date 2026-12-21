@@ -4,11 +4,12 @@ import (
 	"fmt"
 
 	"charm.land/lipgloss/v2"
+	"charm.land/tone"
 )
 
 var (
-	infoStyle = lipgloss.NewStyle().Foreground(lipgloss.BrightCyan)
-	warnStyle = lipgloss.NewStyle().Foreground(lipgloss.BrightYellow)
+	infoStyle = lipgloss.NewStyle().Foreground(tone.Malibu)
+	warnStyle = lipgloss.NewStyle().Foreground(tone.Citron)
 
 	infoArrow = infoStyle.Render(">>")
 	warnArrow = warnStyle.Render(">>")

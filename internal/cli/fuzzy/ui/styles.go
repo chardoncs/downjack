@@ -1,6 +1,9 @@
 package ui
 
-import "charm.land/lipgloss/v2"
+import (
+	"charm.land/lipgloss/v2"
+	"charm.land/tone"
+)
 
 const (
 	listWidth  = 25
@@ -13,11 +16,11 @@ var (
 	listFrameStyle = lipgloss.NewStyle().
 			Height(listHeight + 2).
 			Border(lipgloss.NormalBorder()).
-			BorderForeground(lipgloss.Color("69")).
+			BorderForeground(tone.Thunder).
 			Width(listWidth)
 
 	listItemStyle         = lipgloss.NewStyle()
-	selectedListItemStyle = listItemStyle.Foreground(lipgloss.Color("170"))
+	selectedListItemStyle = listItemStyle.Foreground(tone.Cheeky).Background(tone.BBQ)
 
-	listFooterStyle = lipgloss.NewStyle().Foreground(lipgloss.Color("8"))
+	listFooterStyle = lipgloss.NewStyle().Foreground(tone.Squid)
 )
